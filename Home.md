@@ -1,4 +1,4 @@
-![](KakaoTalk_20160907_222104547.jpg)
+
 ***
 #  Click_Pop_Dingdong
 ***
