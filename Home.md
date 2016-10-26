@@ -41,10 +41,22 @@ They can compete other children with progressing time nay more.
 
 ##  Roles of each member
 ***
-1.  Minje
+Minje
 
-1.  Soyoon
+* 3-min presentation
+* making final report
+* coding of word table logic page
 
-1.  Sangwon
+Soyoon
+
+* making 3-min ppt
+* final presentation
+* coding of ranking and home page
+
+Sangwon
+
+* proposal
+* making final report
+* coding of card game page
 
 ***
