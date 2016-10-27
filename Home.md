@@ -9,10 +9,27 @@
 *  Lee Sangwon(style8914@naver.com)
 
 > > > ###  GOAL
-Easy remember English words for children
+* This program is for children who learning English first
+* Causing interest to children
+* Memorizing English words through Element word search puzzle and English matching card game!!!
+* Just enjoy the game and learning English!!!
 
 ## Desciption of project
-This is the educational application using card game.
+* Element word search puzzle
+
+       There are 5 words that could be the topic of next game.
+
+       Double click the button and complete the whole word
+
+* English matching card
+
+       There are 16 cards to be flipped.
+
+       If the selected two cards are different, then flipped back.
+
+       If the selected two cards are matched, then show the words.
+
+       Count the time that becomes the ranking.
 
 ##  Contents
 ***
@@ -34,10 +51,23 @@ And we can check the ranking of all user's progress time.
 ***
 
 > > > ###Key features
-When children learn the new terminology (or word), it is boring and tired.
-But, when children learn the new terminology using this application, 
-they can learn attractive and efficient while they do game.
-They can compete other children with progressing time nay more.
+* Element word search puzzle
+
+> > > 
+Help improving children’s vocabulary and spelling. 
+
+> > > 
+A great way to build familiarity with new words.
+
+> > > 
+* English matching card
+
+> > > 
+Improve the ability about brain power, concentration and memory.
+
+> > > 
+Game is simple and using is easy.
+
 
 ##  Roles of each member
 ***
