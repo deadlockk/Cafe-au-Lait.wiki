@@ -1,6 +1,6 @@
 
 ***
-#  Click_Pop_Dingdong
+#  Welcome to our cafe
 ***
 
 ***
@@ -9,10 +9,10 @@
 *  Lee Sangwon(style8914@naver.com)
 
 > > > ###  GOAL
-* This program is for children who learning English first
-* Causing interest to children
-* Memorizing English words through Element word search puzzle and English matching card game!!!
-* Just enjoy the game and learning English!!!
+We already have been experienced wandering cafes for empty seats and experienced uncomfortable about ordering in person.
+> > >
+* To reduce spending time for finding empty seats in the café.
+* To reduce spending time for waiting.
 
 ## Desciption of project
 * Element word search puzzle
@@ -33,21 +33,11 @@
 
 ##  Contents
 ***
-First, client should type the name in text field
-And then, client can learn terminology (word)
+* Checking empty seats
+* Reservation
+* Order
+* Exit
 
-In first page, To search the specific word in logic which consists of some alphabat. 
-There are Animal, fruit, sports, number and job category word.
-If we search the word successfully, then the new page appear.
-
-
-In second page, there are some cards which was reversed.
-we should flip the two cards to matching same card.
-If we success to matching same cards, Pop the information.
-
-Finally, when all cards are matched, finish the game.
-store the progress time 
-And we can check the ranking of all user's progress time.
 ***
 
 > > > ###Key features
