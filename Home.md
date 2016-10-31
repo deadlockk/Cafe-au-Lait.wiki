@@ -41,13 +41,15 @@ We already have been experienced wandering cafes for empty seats and experienced
 ***
 
 > > > ###Key features
-* Element word search puzzle
+* Checking empty seat.
 
 > > > 
-Help improving children’s vocabulary and spelling. 
+We don't need to wander any more to find the empty seat. 
+So, it reduce the finding time and a vain effort.
 
 > > > 
-A great way to build familiarity with new words.
+We can reserve the seats using this application.
+It can serve to user about convinience.
 
 > > > 
 * English matching card
