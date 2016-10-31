@@ -36,7 +36,6 @@ We already have been experienced wandering cafes for empty seats and experienced
 * Checking empty seats
 * Reservation
 * Order
-* Exit
 
 ***
 
@@ -52,14 +51,16 @@ We can reserve the seats using this application.
 It can serve to user about convinience.
 
 > > > 
-* English matching card
+* Order
 
 > > > 
-Improve the ability about brain power, concentration and memory.
+We can order using this application, don't need to order directly on counter.
+It can select the specific menu.
+And, it can serve to user about customized coffee.
 
 > > > 
-Game is simple and using is easy.
-
+Server respond the order using message.
+It can notify the waiting time.
 
 ##  Roles of each member
 ***
