@@ -62,6 +62,9 @@ And, it can serve to user about customized coffee.
 Server respond the order using message.
 It can notify the waiting time.
 
+##  Time Line
+
+
 ##  Roles of each member
 ***
 Minje
