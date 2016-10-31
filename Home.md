@@ -4,7 +4,7 @@
 ***
 
 ***
-*  Kwak Minje(kwak46@naver.com)
+*  Kwak Minje(kwakline@naver.com)
 *  Lee Soyoon(youn_306@naver.com)
 *  Lee Sangwon(style8914@naver.com)
 
@@ -15,21 +15,21 @@ We already have been experienced wandering cafes for empty seats and experienced
 * To reduce spending time for waiting.
 
 ## Desciption of project
-* Element word search puzzle
+* Checking empty seats.
 
-       There are 5 words that could be the topic of next game.
+       The users can confirm the empty seats using cafe floor plan.
 
-       Double click the button and complete the whole word
+       Also users can confirm the specific information of seats.
 
-* English matching card
+       And the gruop seats can be reserved.
 
-       There are 16 cards to be flipped.
+* Order
 
-       If the selected two cards are different, then flipped back.
+       Users can check the items which they want to.
 
-       If the selected two cards are matched, then show the words.
+       Also users can check the specific order using order check box.
 
-       Count the time that becomes the ranking.
+       Then, server repond the message to user about waiting time.
 
 ##  Contents
 ***
