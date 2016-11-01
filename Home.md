@@ -63,7 +63,7 @@ Server respond the order using message.
 It can notify the waiting time.
 
 ##  Time Line
-![](C:\Users\Sang\Desktop\ss.PNG)
+
 
 ##  Roles of each member
 ***
