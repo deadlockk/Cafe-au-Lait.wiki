@@ -64,7 +64,7 @@ It can notify the waiting time.
 
 ##  Time Line
 
-
+![](http://blog.naver.com/style8914/220850478733)
 ##  Roles of each member
 ***
 Minje
