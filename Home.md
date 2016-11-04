@@ -1,6 +1,7 @@
 
 ***
-#  Welcome to our cafe
+#  Cafe order & reservation [ Café au Lait ]
+
 ***
 
 ***
@@ -70,19 +71,15 @@ It can notify the waiting time.
 Minje
 
 * 3-min presentation
-* making final report
-* coding of word table logic page
+* Implement the Order page
 
 Soyoon
 
-* making 3-min ppt
-* final presentation
-* coding of ranking and home page
+* 10 min presentation
+* Implement the Reservation page
 
 Sangwon
 
-* proposal
-* making final report
-* coding of card game page
+* Implement the Checking empty seats and Changing the seats page
 
 ***
