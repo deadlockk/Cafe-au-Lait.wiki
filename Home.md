@@ -108,4 +108,7 @@ Sangwon
 
 * Implement the Checking empty seats and Changing the seats page
 * Concentrate in Database and Server
+
+
+
 ***
