@@ -68,6 +68,20 @@ And, it can serve to user about customized coffee.
 Server respond the order using message.
 It can notify the waiting time.
 
+***
+## Operation Manual
+1. Make database named 'network'.
+2. Make a table named 'info' in 'network'.
+
+![](http://imagizer.imageshack.us/v2/640x480q90/923/IWk7h0.png)
+
+3. Follow in Eclipse
+
+
+  Project -> properties -> Java Build Path -> Add External Jars…  
+![](http://imagizer.imageshack.us/v2/640x480q90/921/63Cr2X.png)
+
+4. Start Server running 
 ##  Time Line
 ![](http://postfiles5.naver.net/MjAxNjExMDFfNjQg/MDAxNDc3OTU5MjQ0MzY1.fXkDSlwfMv4NHssEFAdUSbXzYWOCc72Xe1KFf5rSaCsg.y-UbkGwOUDua0dTReUTBqNeZShGnBCWWMPy6SmBRycYg.PNG.style8914/ss.PNG?type=w773)
 
