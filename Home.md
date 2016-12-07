@@ -94,14 +94,14 @@ Minje
 
 * 3-min presentation
 * Implement the Order page
-
+* Concentrate in Server
 Soyoon
 
 * 10 min presentation
 * Implement the Reservation page
-
+* Concentrate in GUI
 Sangwon
 
 * Implement the Checking empty seats and Changing the seats page
-
+* Concentrate in Database and Server
 ***
