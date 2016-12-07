@@ -20,19 +20,3 @@ We already have been experienced wandering cafes for empty seats and experienced
 
 
 
-## Class
-*  Server
-  *  
-*  Main_page
-  * 
-*  Change the seat
-  * 
-*  Check the seat
-  * 
-*  Order
-  * 
-*  Submenu1,2
-  * 
-*  Reservation
-  * 
-
