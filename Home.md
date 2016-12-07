@@ -30,13 +30,18 @@ We already have been experienced wandering cafes for empty seats and experienced
 
        Also users can check the specific order using order check box.
 
-       Then, server repond the message to user about waiting time.
+       Then, server respond the message to user about waiting time.
 
 ##  Contents
 ***
-* Checking empty seats
-* Reservation
+* Check the seats
+  * check the table's statement.
+  * Reservation for group table.
+* Change the seat
 * Order
+* Server
+
+(Details in each page.)
 
 ***
 
@@ -49,7 +54,7 @@ So, it reduce the finding time and a vain effort.
 
 > > > 
 We can reserve the seats using this application.
-It can serve to user about convinience.
+It can serve to user about convenience.
 
 > > > 
 * Order
