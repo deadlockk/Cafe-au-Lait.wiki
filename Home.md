@@ -86,7 +86,7 @@ It can notify the waiting time.
 ![](http://postfiles5.naver.net/MjAxNjExMDFfNjQg/MDAxNDc3OTU5MjQ0MzY1.fXkDSlwfMv4NHssEFAdUSbXzYWOCc72Xe1KFf5rSaCsg.y-UbkGwOUDua0dTReUTBqNeZShGnBCWWMPy6SmBRycYg.PNG.style8914/ss.PNG?type=w773)
 
 ## Progress
-We have done about 90%.
+We have done 100%.
 
 ##  Roles of each member
 ***
