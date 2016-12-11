@@ -87,6 +87,7 @@ It can notify the waiting time.
 
 ## Progress
 We have done 100%.
+We completed the project that we planned at first proposal.
 
 ##  Roles of each member
 ***
